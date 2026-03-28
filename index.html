@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Fashion Selector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>👗 Fashion Selector</h1>
+
+    <div class="card">
+        <label>الجنس</label>
+        <select id="gender" onchange="changeColor()">
+            <option value="">اختر</option>
+            <option value="male">رجل</option>
+            <option value="female">امرأة</option>
+        </select>
+    </div>
+
+    <div class="card">
+        <label>الوجهة</label>
+        <select id="place">
+            <option value="university">جامعة</option>
+            <option value="party">حفلة</option>
+            <option value="work">عمل</option>
+        </select>
+    </div>
+
+    <div class="card">
+        <label>شكل الجسم</label>
+        <select id="body">
+            <option value="pear">كمثرى</option>
+            <option value="apple">تفاحة</option>
+            <option value="rectangle">مستطيل</option>
+        </select>
+    </div>
+
+    <button onclick="suggest()">✨ عرض اللوك</button>
+
+    <div id="result" class="result-card">
+        <h2 id="title"></h2>
+        <img id="image" src="" alt="">
+        <p id="description"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
